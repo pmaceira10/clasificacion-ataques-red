@@ -1,0 +1,8 @@
+Modelo,Mejor F1 Macro,Mejores Parámetros
+LightGBM,0.9952282741080009,"{'learning_rate': 0.1, 'max_depth': 10, 'n_estimators': 100}"
+Random Forest,0.9944759747648109,"{'max_depth': None, 'min_samples_split': 2, 'n_estimators': 100}"
+HistGradientBoosting,0.9944535180679178,"{'learning_rate': 0.1, 'max_depth': None, 'max_iter': 100}"
+XGBoost,0.993485758270294,"{'learning_rate': 0.1, 'max_depth': 5, 'n_estimators': 200}"
+KNN,0.9776263771789445,"{'knn__n_neighbors': 3, 'knn__weights': 'distance'}"
+SVM,0.9740187921063876,"{'svm__C': 10, 'svm__gamma': 'scale', 'svm__kernel': 'rbf'}"
+Logistic Regression,0.9154095525160555,"{'logreg__C': 1, 'logreg__penalty': 'l2', 'logreg__solver': 'lbfgs'}"
